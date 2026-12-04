@@ -20,7 +20,7 @@ test.describe('suite 1', () => {
 
 test.describe('suite 2', () => {
   test.beforeEach(async ({ page }) => {
-    await page.getByText('Charts').click();
+    await page.getByText('Charts', { exact: true }).click();
   });
 
   test('this is a first test', async ({ page }) => {
